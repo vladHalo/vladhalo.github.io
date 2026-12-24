@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TWINFORGE</title>
+  <meta name="description" content="TWINFORGE is an indie game studio, the makers of Floating Island Build Survival.">
+  <link rel="icon" href="icon.png">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background: radial-gradient(circle at 50% 110%, #7a3212 0%, #2a1a1c 45%, #14141b 80%) fixed;
+      color: #f6ede4;
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+      text-align: center;
+    }
+
+    main { width: 100%; max-width: 560px; }
+
+    .icon {
+      width: 144px;
+      height: 144px;
+      border-radius: 32px;
+      object-fit: cover;
+      box-shadow: 0 16px 48px rgba(255, 122, 41, .35);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 11vw, 4.2rem);
+      line-height: 1;
+      letter-spacing: .04em;
+    }
+
+    h1 span { color: #ff8a3d; }
+
+    p {
+      margin: 20px auto 32px;
+      max-width: 38ch;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #d9cabd;
+    }
+
+    nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+
+    a {
+      padding: 14px 24px;
+      border: 2px solid #ff8a3d;
+      border-radius: 12px;
+      color: #f6ede4;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a.primary { background: #ff8a3d; color: #1c1210; }
+    a:hover { filter: brightness(1.15); }
+    a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+    footer { margin-top: 48px; font-size: .9rem; color: #b8a596; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="icon" src="icon.png" alt="" onerror="this.remove()">
+    <h1>TWIN<span>FORGE</span></h1>
+    <p>Indie game studio. Our first game, Floating Island Build Survival, is out now on Android.</p>
+    <nav>
+      <a class="primary" href="https://play.google.com/store/apps/details?id=com.twinforge.floating.island.build.survival">Get it on Google Play</a>
+      <a href="https://www.instagram.com/playtwinforge/">Instagram</a>
+    </nav>
+    <footer>&copy; 2026 TWINFORGE</footer>
+  </main>
+</body>
+</html>
